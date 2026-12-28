@@ -620,7 +620,7 @@ function AuthScreen({ onAuthenticated }: {
 
       {!showPat && (
         <span style={{ ...s.body, fontSize: 10, color: 'var(--text-tertiary)', textAlign: 'center', lineHeight: 1.5 }}>
-          grants read-only access to your files
+          lets this plugin read your files and libraries, and write comments, dev resources and webhooks
         </span>
       )}
     </div>
